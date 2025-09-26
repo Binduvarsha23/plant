@@ -1,0 +1,81 @@
+.weather-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(135, 206, 235, 0.7), rgba(152, 251, 152, 0.7));
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Arial', sans-serif;
+    padding-left: 30px;
+  }
+  
+  .weather-container h2 {
+    font-size: 1.8rem;
+    color: #4a7c59;
+    margin-bottom: 20px;
+  }
+  
+  .weather-container p {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: #333;
+  }
+  
+  .location-input {
+    padding: 8px;
+    width: 30%;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+  
+  .crop-selection label {
+    font-size: 1rem;
+    color: #4a7c59;
+    margin-bottom: 10px;
+    display: block;
+  }
+  
+  .crop-selection select {
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    margin-top: 5px;
+    font-size: 1rem;
+  }
+  
+  button {
+    background-color: #4a7c59;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+  }
+  
+  button:hover {
+    background-color: #3a6347;
+  }
+  
+  .weather-result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+  }
+  
+  .weather-result strong {
+    color: #4a7c59;
+    display: block;
+    margin-bottom: 8px;
+  }
+  
+  .weather-result span {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+  }
+  
